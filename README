@@ -1,0 +1,30 @@
+fruitNinja README
+
+OVERVIEW:
+
+       My fruitNinja has:
+           - 11 non-abstract classes: App, Game, CS15FruitNinjaFrame, CS15Blade,
+           CS15ScoreController, Fruit, Apple, Lemon, Peach, Pear, and Bomb.
+           - 3 abstract classes: CS15Bomb, CS15Fruit, and CS15FruitNinjaGame.
+           - 1 interface: Playable.
+           - 1 static constant class.
+
+       They interact in the following ways:
+           - App is a stencil class that contains the instance of the top-level class
+           and make the Game and CS15ScoreController show up in the Frame.
+           - Game acts as the top-level class and takes CS15Blade and CS15ScoreController
+           instances and methods required for the game.
+           - Fruit is a superclass that extends CS15Fruit and implements Playable.
+           - Apple, Lemon, Peach, and Pear extends Fruit.
+           - Bomb extends CS15Bomb and implements Playable.
+
+
+DESIGN CHOICES:
+       I associated the CS15ScoreController class with the Game and Fruit classes.
+       I also associated the CS15Blade with the Playable interface. It was necessary
+       to allow the game and fruits to communicate with the same controller and the
+       same blade.
+
+KNOWN BUGS: n/a
+
+HOURS SPENT: This project took me approximately 20 hours to complete.
